@@ -1,0 +1,26 @@
+name: Check script
+
+# The fast gate a long-running session runs locally: scripts/check.sh, the
+# same file the Stop hook runs in a cloud session. It runs rustfmt, clippy and
+# the Redis tests against a throwaway Redis. The path-filtered ci.yml and the
+# other upstream workflows stay.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check script
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: scripts/check.sh
+        run: bash scripts/check.sh
