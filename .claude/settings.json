@@ -4,6 +4,7 @@
       "Read(.env)",
       "Read(.env.*)",
       "Read(!.env.template)",
+      "Read(!.env.example)",
       "Bash(git * --hard*)",
       "Bash(git checkout -- *)",
       "Bash(git branch -D *)",
@@ -21,8 +22,7 @@
       "Edit(/.claude/hooks/**)",
       "Edit(/.claude/settings*.json)",
       "Edit(/.claude/skills/verify/**)",
-      "Edit(/scripts/check.sh)",
-      "Edit(/tests/acceptance/**)"
+      "Edit(/scripts/check.sh)"
     ]
   },
   "hooks": {

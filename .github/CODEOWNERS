@@ -8,6 +8,7 @@
 /REVIEW.md         @ruizdiazever
 /Cargo.toml        @ruizdiazever
 /Cargo.lock        @ruizdiazever
-/tests/**          @ruizdiazever
 /src/**            @ruizdiazever
 /lua/**            @ruizdiazever
+/deny.toml         @ruizdiazever
+/supply-chain/**   @ruizdiazever

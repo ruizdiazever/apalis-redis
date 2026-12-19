@@ -43,7 +43,7 @@ if [ -z "${REDIS_URL:-}" ]; then
       export REDIS_URL="redis://127.0.0.1:${port}/?protocol=resp3"
       ready=0
       for _ in $(seq 1 30); do
-        if docker exec "$container" redis-cli ping 2>/dev/null | grep -q PONG; then
+        if [ "$(docker exec "$container" redis-cli ping 2>/dev/null)" = "PONG" ]; then
           ready=1
           break
         fi
