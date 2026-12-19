@@ -1,1 +1,13 @@
 *       @geofmureithi
+
+# Files that decide what passes, and the risky paths of this fork. One owner
+# today; branch protection is what makes a review required.
+/.github/**        @ruizdiazever
+/.claude/**        @ruizdiazever
+/scripts/**        @ruizdiazever
+/REVIEW.md         @ruizdiazever
+/Cargo.toml        @ruizdiazever
+/Cargo.lock        @ruizdiazever
+/tests/**          @ruizdiazever
+/src/**            @ruizdiazever
+/lua/**            @ruizdiazever
